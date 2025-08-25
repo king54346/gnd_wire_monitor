@@ -1,0 +1,65 @@
+/*
+ * SPDX-FileCopyrightText: 2021 Espressif Systems (Shanghai) CO LTD
+ *
+ * SPDX-License-Identifier: Unlicense OR CC0-1.0
+ */
+
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+
+/* Attributes State Machine */
+enum {
+    IDX_SVC,
+    // IDX_OTA_SVC,
+    
+    IDX_CHAR_WORKMODE,
+    IDX_CHAR_VAL_WORKMODE,
+    IDX_CHAR_CFG_WORKMODE,
+
+    IDX_CHAR_IPADDR,
+    IDX_CHAR_VAL_IPADDR,
+    IDX_CHAR_CFG_IPADDR,
+
+    IDX_CHAR_ALARM,
+    IDX_CHAR_VAL_ALARM,
+    IDX_CHAR_CFG_ALARM,
+
+    IDX_CHAR_CURRENT,
+    IDX_CHAR_VAL_CURRENT,
+    IDX_CHAR_CFG_CURRENT,
+
+    IDX_CHAR_GNSS,
+    IDX_CHAR_VAL_GNSS,
+    IDX_CHAR_CFG_GNSS,
+
+    IDX_CHAR_ALARM_HYST,
+    IDX_CHAR_VAL_ALARM_HYST,
+    IDX_CHAR_CFG_ALARM_HYST,
+
+    IDX_CHAR_CURR_CALI,
+    IDX_CHAR_VAL_CURR_CALI,
+    IDX_CHAR_CFG_CURR_CALI,
+
+    IDX_CHAR_OTA,
+    IDX_CHAR_VAL_OTA,
+    IDX_CHAR_CFG_OTA,
+
+    IDX_CHAR_ROLE_MODE,
+    IDX_CHAR_VAL_ROLE_MODE,
+    IDX_CHAR_CFG_ROLE_MODE,
+
+    IDX_CHAR_BLE_NAME,
+    IDX_CHAR_VAL_BLE_NAME,
+    IDX_CHAR_CFG_BLE_NAME,
+
+    IDX_CHAR_OTA_CTRL,
+    IDX_CHAR_VAL_OTA_CTRL,
+
+    IDX_CHAR_OTA_DATA,
+    IDX_CHAR_VAL_OTA_DATA,
+
+    MESH_IDX_NB,
+};
+
+void ble_service_init(void);
